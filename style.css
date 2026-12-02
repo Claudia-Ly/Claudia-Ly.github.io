@@ -59,7 +59,7 @@ nav { display: flex; flex-wrap: wrap; gap: .4rem 1.3rem; }
 .languages span { color: var(--secondary); }
 .cv-links { margin: 0; padding: 0; list-style: none; }
 .cv-links li + li { margin-top: .35rem; }
-.teaching, .contact { border-top: 1px solid var(--line); }
+.contact { border-top: 1px solid var(--line); }
 .intro {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
@@ -121,7 +121,7 @@ h1 {
 .research .section-label,
 .research a { color: inherit; }
 .research a:focus-visible { outline-color: currentColor; }
-.research-grid, .teaching, .cv, .contact {
+.research-grid, .cv, .contact {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   align-items: start;
@@ -136,7 +136,7 @@ h1 {
   .intro { grid-template-columns: minmax(0, 1fr) 10rem; gap: 2.5rem; }
   .portrait { max-width: none; }
   .languages { margin-inline-start: auto; }
-  .research-grid, .teaching, .cv, .contact {
+  .research-grid, .cv, .contact {
     grid-template-columns: 9.5rem minmax(0, 1fr);
     gap: 1rem 2rem;
   }
