@@ -46,6 +46,12 @@ a:focus-visible, input:focus-visible, button:focus-visible {
 nav { display: flex; flex-wrap: wrap; gap: .4rem 1.3rem; }
 nav a { text-decoration: none; }
 nav a:hover, .wordmark:hover { text-decoration: underline; }
+.languages { gap: .45rem; margin-inline-start: auto; }
+.languages [aria-current="page"] { font-weight: 650; text-decoration: underline; }
+.languages span { color: var(--secondary); }
+.cv-links { margin: 0; padding: 0; list-style: none; }
+.cv-links li + li { margin-top: .35rem; }
+.teaching, .contact { border-top: 1px solid var(--line); }
 .intro {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 10rem;
@@ -99,7 +105,7 @@ h1 {
   background: var(--green-wash);
   border-block: 1px solid var(--line);
 }
-.research-grid, .contact {
+.research-grid, .teaching, .cv, .contact {
   display: grid;
   grid-template-columns: 9.5rem minmax(0, 1fr);
   align-items: start;
@@ -113,5 +119,6 @@ h1 {
   .wrap { width: calc(100% - 2rem); }
   .intro { grid-template-columns: 1fr; gap: 1.35rem; }
   .portrait { max-width: 9rem; }
-  .research-grid, .contact { grid-template-columns: 1fr; gap: .65rem; }
+  .languages { margin-inline-start: 0; }
+  .research-grid, .teaching, .cv, .contact { grid-template-columns: 1fr; gap: .65rem; }
 }

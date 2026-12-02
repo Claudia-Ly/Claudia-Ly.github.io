@@ -5,6 +5,18 @@ const placeholder = document.getElementById("portrait-placeholder");
 const remove = document.getElementById("portrait-remove");
 const status = document.getElementById("portrait-status");
 
+const messages = document.documentElement.lang === "es"
+  ? {
+      ready: "La vista previa está lista.",
+      invalid: "No se pudo abrir esta foto. Prueba una imagen JPEG, PNG o WebP.",
+      removed: "Se quitó la vista previa.",
+    }
+  : {
+      ready: "Photo preview ready.",
+      invalid: "This photo could not be opened. Try a JPEG, PNG, or WebP image.",
+      removed: "Photo preview removed.",
+    };
+
 controls.hidden = false;
 let previewUrl;
 
@@ -32,16 +44,16 @@ photo.addEventListener("load", () => {
   photo.hidden = false;
   placeholder.hidden = true;
   remove.hidden = false;
-  status.textContent = "Photo preview ready.";
+  status.textContent = messages.ready;
 });
 
 photo.addEventListener("error", () => {
   clearPreview();
-  status.textContent = "This photo could not be opened. Try a JPEG, PNG, or WebP image.";
+  status.textContent = messages.invalid;
 });
 
 remove.addEventListener("click", () => {
   clearPreview();
-  status.textContent = "Photo preview removed.";
+  status.textContent = messages.removed;
   input.focus();
 });
