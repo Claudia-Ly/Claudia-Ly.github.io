@@ -1,6 +1,7 @@
 :root {
   color-scheme: light;
-  --paper: #f5f1e8;
+  --paper: #f7f5ec;
+  --research-background: #1f302b;
   --text: #272e2a;
   --secondary: #4e5951;
   --accent: #295b48;
@@ -113,8 +114,8 @@ h1 {
 }
 #portrait-note, .portrait-status { color: var(--secondary); }
 .research {
-  background: var(--accent);
-  border-block: 1px solid var(--accent);
+  background: var(--research-background);
+  border-block: 1px solid var(--research-background);
   color: var(--paper);
 }
 .research .section-label,
