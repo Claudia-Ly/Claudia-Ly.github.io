@@ -1,7 +1,7 @@
 :root {
   color-scheme: light;
   --paper: #f7f5ec;
-  --research-background: #1f302b;
+  --dark-background: #1f302b;
   --text: #272e2a;
   --secondary: #4e5951;
   --accent: #295b48;
@@ -17,6 +17,16 @@ body {
   font: 1rem/1.65 system-ui, sans-serif;
   container-type: inline-size;
   overflow-wrap: anywhere;
+}
+.dark-band {
+  --text: var(--paper);
+  --secondary: #dae5de;
+  --accent: var(--paper);
+  --line: #8b9e94;
+  --green-wash: #2d453c;
+  color-scheme: dark;
+  background: var(--dark-background);
+  color: var(--text);
 }
 h1, h2, h3, p { margin: 0; }
 a { color: var(--accent); text-underline-offset: .22em; }
@@ -36,7 +46,7 @@ a:focus-visible, input:focus-visible, button:focus-visible {
 }
 .skip:focus { transform: none; }
 #main-content:focus-visible {
-  outline: 2px solid var(--accent);
+  outline: 2px solid var(--paper);
   outline-offset: -2px;
 }
 .wrap { width: min(50rem, calc(100% - 2rem)); margin-inline: auto; }
@@ -49,7 +59,7 @@ a:focus-visible, input:focus-visible, button:focus-visible {
   padding-block: 1.1rem;
   font-size: .9375rem;
 }
-.site-header { border-bottom: 2px solid var(--accent); }
+.site-header { border-bottom: 1px solid var(--line); }
 .site-footer { border-top: 1px solid var(--line); color: var(--secondary); }
 .wordmark { color: var(--accent); font-weight: 650; text-decoration: none; }
 nav { display: flex; flex-wrap: wrap; gap: .4rem 1.3rem; }
@@ -113,14 +123,6 @@ h1 {
   cursor: pointer;
 }
 #portrait-note, .portrait-status { color: var(--secondary); }
-.research {
-  background: var(--research-background);
-  border-block: 1px solid var(--research-background);
-  color: var(--paper);
-}
-.research .section-label,
-.research a { color: inherit; }
-.research a:focus-visible { outline-color: currentColor; }
 .research-grid, .cv, .contact {
   display: grid;
   grid-template-columns: minmax(0, 1fr);

@@ -12,40 +12,44 @@
 </head>
 <body>
   <a class="skip" href="#main-content">Ir al contenido</a>
-  <header class="site-header wrap" id="top">
-    <a class="wordmark" href="#top" aria-label="Claudia Ly, inicio">Claudia Ly</a>
-    <nav aria-label="Navegación principal">
-      <a href="#research">Investigación actual</a>
-      <a href="#cv">CV</a>
-      <a href="#contact">Contacto</a>
-    </nav>
-    <nav class="languages" aria-label="Idioma de la página">
-      <a href="../" lang="en" hreflang="en">English</a>
-      <span aria-hidden="true">/</span>
-      <a href="./" lang="es" hreflang="es" aria-current="page">Español</a>
-    </nav>
-  </header>
+  <div class="dark-band header-band">
+    <header class="site-header wrap" id="top">
+      <a class="wordmark" href="#top" aria-label="Claudia Ly, inicio">Claudia Ly</a>
+      <nav aria-label="Navegación principal">
+        <a href="#research">Investigación actual</a>
+        <a href="#cv">CV</a>
+        <a href="#contact">Contacto</a>
+      </nav>
+      <nav class="languages" aria-label="Idioma de la página">
+        <a href="../" lang="en" hreflang="en">English</a>
+        <span aria-hidden="true">/</span>
+        <a href="./" lang="es" hreflang="es" aria-current="page">Español</a>
+      </nav>
+    </header>
+  </div>
   <main id="main-content" tabindex="-1">
-    <section class="intro wrap" aria-labelledby="name">
-      <div class="profile">
-        <div class="identity">
-          <h1 id="name">Claudia Ly</h1>
-          <p class="affiliation">Doctoranda en Currículo e Instrucción<br>Universidad de Wisconsin–Madison</p>
+    <section class="dark-band" aria-labelledby="name">
+      <div class="intro wrap">
+        <div class="profile">
+          <div class="identity">
+            <h1 id="name">Claudia Ly</h1>
+            <p class="affiliation">Doctoranda en Currículo e Instrucción<br>Universidad de Wisconsin–Madison</p>
+          </div>
+          <p class="introduction">Mis intereses de investigación se sitúan en el cruce entre los estudios curriculares y el análisis comparado de las políticas educativas. Una pregunta central de mi investigación es qué nociones de ciudadano y de ciudadanía operan en los documentos curriculares, las propuestas educativas y los marcos de política educativa, y cómo llegaron a formularse. Esta pregunta se aborda mediante el análisis de los contextos históricos y coloniales en los que surgen esas nociones, y de los procesos de gobernanza educativa a través de los cuales circulan y adquieren autoridad.</p>
+          <p class="fellowship">Beca de la Escuela de Posgrado de UW–Madison (2026–2027).</p>
         </div>
-        <p class="introduction">Mis intereses de investigación se sitúan en el cruce entre los estudios curriculares y el análisis comparado de las políticas educativas. Una pregunta central de mi investigación es qué nociones de ciudadano y de ciudadanía operan en los documentos curriculares, las propuestas educativas y los marcos de política educativa, y cómo llegaron a formularse. Esta pregunta se aborda mediante el análisis de los contextos históricos y coloniales en los que surgen esas nociones, y de los procesos de gobernanza educativa a través de los cuales circulan y adquieren autoridad.</p>
-        <p class="fellowship">Beca de la Escuela de Posgrado de UW–Madison (2026–2027).</p>
-      </div>
-      <div class="portrait">
-        <div class="portrait-frame">
-          <span id="portrait-placeholder">Retrato</span>
-          <img id="portrait-photo" alt="Retrato de Claudia Ly" hidden>
-        </div>
-        <div class="portrait-controls" id="portrait-controls" hidden>
-          <label for="portrait-input">Probar una foto</label>
-          <input id="portrait-input" type="file" accept="image/*" aria-describedby="portrait-note">
-          <p id="portrait-note">Visible solo en esta pestaña.</p>
-          <button id="portrait-remove" type="button" hidden>Quitar vista previa</button>
-          <p id="portrait-status" class="portrait-status" role="status"></p>
+        <div class="portrait">
+          <div class="portrait-frame">
+            <span id="portrait-placeholder">Retrato</span>
+            <img id="portrait-photo" alt="Retrato de Claudia Ly" hidden>
+          </div>
+          <div class="portrait-controls" id="portrait-controls" hidden>
+            <label for="portrait-input">Probar una foto</label>
+            <input id="portrait-input" type="file" accept="image/*" aria-describedby="portrait-note">
+            <p id="portrait-note">Visible solo en esta pestaña.</p>
+            <button id="portrait-remove" type="button" hidden>Quitar vista previa</button>
+            <p id="portrait-status" class="portrait-status" role="status"></p>
+          </div>
         </div>
       </div>
     </section>
@@ -66,22 +70,26 @@
       </div>
     </section>
 
-    <section class="cv wrap" id="cv" aria-labelledby="cv-title">
-      <h2 class="section-label" id="cv-title">Currículum vitae</h2>
-      <ul class="cv-links">
-        <li><a href="../claudia-ly-cv-es.pdf" hreflang="es" download>Descargar CV en español (PDF)</a></li>
-        <li><a href="../claudia-ly-cv.pdf" lang="en" hreflang="en" download>Download CV in English (PDF)</a></li>
-      </ul>
-    </section>
+    <div class="dark-band">
+      <section class="cv wrap" id="cv" aria-labelledby="cv-title">
+        <h2 class="section-label" id="cv-title">Currículum vitae</h2>
+        <ul class="cv-links">
+          <li><a href="../claudia-ly-cv-es.pdf" hreflang="es" download>Descargar CV en español (PDF)</a></li>
+          <li><a href="../claudia-ly-cv.pdf" lang="en" hreflang="en" download>Download CV in English (PDF)</a></li>
+        </ul>
+      </section>
 
-    <section class="contact wrap" id="contact" aria-labelledby="contact-title">
-      <h2 class="section-label" id="contact-title">Contacto</h2>
-      <a href="mailto:lyhuaman@wisc.edu">lyhuaman@wisc.edu</a>
-    </section>
+      <section class="contact wrap" id="contact" aria-labelledby="contact-title">
+        <h2 class="section-label" id="contact-title">Contacto</h2>
+        <a href="mailto:lyhuaman@wisc.edu">lyhuaman@wisc.edu</a>
+      </section>
+    </div>
   </main>
-  <footer class="site-footer wrap">
-    <span>Universidad de Wisconsin–Madison</span>
-    <a href="#top">Volver arriba</a>
-  </footer>
+  <div class="dark-band footer-band">
+    <footer class="site-footer wrap">
+      <span>Universidad de Wisconsin–Madison</span>
+      <a href="#top">Volver arriba</a>
+    </footer>
+  </div>
 </body>
 </html>
