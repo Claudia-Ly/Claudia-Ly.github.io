@@ -113,9 +113,13 @@ h1 {
 }
 #portrait-note, .portrait-status { color: var(--secondary); }
 .research {
-  background: var(--green-wash);
-  border-block: 1px solid var(--line);
+  background: var(--accent);
+  border-block: 1px solid var(--accent);
+  color: var(--paper);
 }
+.research .section-label,
+.research a { color: inherit; }
+.research a:focus-visible { outline-color: currentColor; }
 .research-grid, .teaching, .cv, .contact {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
